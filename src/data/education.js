@@ -10,7 +10,8 @@ export const research = {
   title:
     "UMTL-FairCAM: Unifying Multi-Task Learning and Fairness-Aware Explainability for Equitable Dermatological Diagnosis",
   role: "Co-author",
-  status: "Accepted at IEEE ICEFEET 2026",
+  status: "Published on IEEE Xplore",
+  url: "https://ieeexplore.ieee.org/document/11840426",
   venue: "NIT Patna",
   areas: [
     "Explainable AI",

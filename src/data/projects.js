@@ -1,5 +1,39 @@
 export const projects = [
   {
+    id: "machineguard-ai",
+    category: "Live project",
+    title: "MachineGuard AI — Predictive Maintenance Platform",
+    summary:
+      "Live predictive-maintenance platform serving a trained NASA C-MAPSS model: remaining-useful-life RMSE 15.0 cycles and anomaly-detection F1 0.94, with a real-time fault-injection simulator.",
+    problem:
+      "Industrial machines fail without warning; maintenance teams need early anomaly signals and a reliable estimate of remaining useful life.",
+    solution:
+      "Trained HistGradientBoosting (RUL) and Isolation Forest (anomaly) models on NASA C-MAPSS FD001 with engine-level splits to prevent leakage and 212 rolling, lag and trend features. FastAPI serves the model with a train-on-startup lifecycle; readings, predictions and alerts persist in PostgreSQL.",
+    contribution:
+      "Built the full stack: ML training/evaluation pipeline, FastAPI + PostgreSQL backend, React dashboard with WebSocket sensor stream, Docker setup and GitHub Actions CI (40 backend + 15 ML tests).",
+    stack: ["Python", "FastAPI", "React", "PostgreSQL", "scikit-learn", "Docker", "WebSockets"],
+    liveUrl: "https://machineguard-dashboard.onrender.com",
+    apiUrl: "https://machineguard-ai-vocy.onrender.com/docs",
+    repoUrl: "https://github.com/Shreepad-Sharnarthi/MachineGuard-AI",
+  },
+  {
+    id: "hr-analytics",
+    category: "Live project",
+    title: "HR Analytics & HRMS",
+    summary:
+      "Live full HRMS with role-based access and employee self-service, attendance, leave, Decimal payroll workflow, recruitment pipeline and audit log — 81 automated tests.",
+    problem:
+      "Employee administration involves connected workflows for attendance, leave, payroll and recruitment, with different access for HR, managers and employees.",
+    solution:
+      "Django + DRF application with HR Admin / Manager / Employee roles, object-level scoping, attendance with late and leave integration, payroll draft-to-paid workflow with unpaid-leave deductions, validated recruitment stage transitions, signal-based audit log and in-app notifications.",
+    contribution:
+      "Designed and built all modules, analytics dashboard (Chart.js), REST API and seeded demo accounts for each role. Demo login: demo / demo1234 (also manager / employee).",
+    stack: ["Python", "Django", "Django REST Framework", "Chart.js", "Bootstrap", "Pandas"],
+    liveUrl: "https://hr-analytics-employee-management.onrender.com/",
+    demoNote: "Demo login: demo / demo1234 · manager / demo1234 · employee / demo1234",
+    repoUrl: "https://github.com/Shreepad-Sharnarthi/HR-Analytics-Employee-Management-System",
+  },
+  {
     id: "packaging-quality",
     category: "Professional",
     title: "Packaging Quality & Production Management System",
@@ -49,21 +83,6 @@ export const projects = [
     repoUrl: "",
   },
   {
-    id: "hr-analytics",
-    category: "Personal & academic",
-    title: "HR Analytics & Employee Management System",
-    summary:
-      "Full-stack HR system for core employee operations and an analytics dashboard.",
-    problem:
-      "Employee administration involves connected workflows for attendance, leave, payroll and performance.",
-    solution:
-      "Built a Django MVT application with a normalised MySQL database, role-based access, JWT authentication and dashboard visualisations.",
-    contribution:
-      "Implemented employee, department, attendance, leave, payroll, performance and recruitment modules, plus CRUD flows and interactive Chart.js views.",
-    stack: ["Python", "Django", "MySQL", "Django ORM", "Chart.js", "JWT"],
-    repoUrl: "",
-  },
-  {
     id: "egret",
     category: "Personal & academic",
     title: "Egret — AI-Powered Precision Agriculture Platform",
@@ -76,7 +95,7 @@ export const projects = [
     contribution:
       "Built the Flask application and data preparation pipeline connecting structured inputs to AI-generated crop recommendations.",
     stack: ["Python", "Flask", "Pandas", "NumPy", "Gemini API"],
-    repoUrl: "",
+    repoUrl: "https://github.com/Shreepad-Sharnarthi/AI-Powered-Precision-Agriculture-Platform-Egret-",
   },
   {
     id: "ai-diagnostic",

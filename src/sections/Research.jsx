@@ -28,7 +28,7 @@ export default function Research() {
                   return <span key={area}><Icon size={14} aria-hidden="true" />{area}</span>;
                 })}
               </div>
-              <p className="research-note">Paper accepted at IEEE ICEFEET 2026. Publication details are not listed in the résumé.</p>
+              <p className="research-note">Presented at IEEE ICEFEET 2026 and published on IEEE Xplore. <a href={research.url} target="_blank" rel="noopener noreferrer">Read the paper</a></p>
             </div>
             <span className="research-card__index" aria-hidden="true">R / 01</span>
           </article>

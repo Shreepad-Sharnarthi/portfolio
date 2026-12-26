@@ -19,6 +19,14 @@ export default function ProjectCard({ project, index = 0 }) {
       <div className="tag-list project-tags" aria-label="Technologies">
         {project.stack.map((item) => <span className="tag" key={item}>{item}</span>)}
       </div>
+      {(project.liveUrl || project.apiUrl || project.repoUrl) && (
+        <div className="project-links">
+          {project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">Live demo</a>}
+          {project.apiUrl && <a href={project.apiUrl} target="_blank" rel="noopener noreferrer">API docs</a>}
+          {project.repoUrl && <a href={project.repoUrl} target="_blank" rel="noopener noreferrer">GitHub</a>}
+        </div>
+      )}
+      {project.demoNote && <p className="project-demo-note">{project.demoNote}</p>}
       <details className="project-details">
         <summary>
           <span>Project details</span>
